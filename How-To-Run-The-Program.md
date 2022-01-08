@@ -1,0 +1,22 @@
+We have two jar files: Ex4_Server_v0.0.jar and """""""""".jar
+
+Ex4_Server_v0.0.jar is the server file that we must activate in order to start playing.
+The server provides us the information we need in order to play the game- and we have to connect it to start the game.
+
+In order to run Ex4_Server_v0.0.jar, simply enter the src directory, open cmd through src path and run the following command:
+java -jar Ex4_Server_v0.0.jar "LEVEL" (0-15 levels to choose)
+
+"""""""""".jar is the algorithm that playing the game file.It connect the server, pull the information and with the algorithms we used, catch the pokemons on the graph.
+
+In order to run """""""""".jar, enter the out directory and then to artifacts directory, open cmd through this path and run the following command:
+java -jar """""""""".jar
+
+After runnig the both files, the following windoww should pop up with the relevant level, and you can see your offline game in " live".
+
+![2022-01-08 (7)](https://user-images.githubusercontent.com/92723105/148659474-4579639c-6dbd-49a1-a539-1c650e8916ee.png)
+
+After the game is finished you can see your result on the screen, and then exit:
+
+![2022-01-08 (8)](https://user-images.githubusercontent.com/92723105/148659517-155e60ba-95ce-4d28-84e8-ac76b6c848ec.png)
+
+ 
