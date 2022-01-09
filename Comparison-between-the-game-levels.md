@@ -1,6 +1,6 @@
 **level 0:**
 
-Time: 30 secs. \n
+Time: 30 secs. 
 Moves: 262. 
 Score: 85.
 
@@ -67,40 +67,34 @@ Score: 130.
 **level 11:**
 
 Time: 60 secs. 
-Moves: 534. \n
+Moves: 534. 
 Score: 820.
 
 **level 12:**
 
-Time: 30 secs.
-
-Moves: 265.
-
+Time: 30 secs. 
+Moves: 265. 
 Score: 40.
 
 **level 13:**
 
-Time: 60 secs.
-
-Moves: 535.
-
+Time: 60 secs. 
+Moves: 535. 
 Score: 259.
 
 **level 14:**
 
-Time: 30 secs.
-
-Moves: 262.
-
+Time: 30 secs. 
+Moves: 262. 
 Score: 161.
 
 **level 15:**
 
-Time: 60 secs.
-
-Moves: 532.
-
+Time: 60 secs. 
+Moves: 532. 
 Score: 262.
+
+**log lines:**
 
 {"GameServer":{"pokemons":1,"is_logged_in":false,"moves":262,"grade":85,"game_level":0,"max_user_level":-1,"id":0,"graph":"data/A0","agents":1}}
 
