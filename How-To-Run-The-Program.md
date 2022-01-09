@@ -1,17 +1,17 @@
-We have two jar files: Ex4_Server_v0.0.jar and """""""""".jar
+We have two jar files: Ex4_Server_v0.0.jar and Pokemon_Game_OOP.jar
 
 Ex4_Server_v0.0.jar is the server file that we must activate in order to start playing.
 The server provides us the information we need in order to play the game- and we have to connect it to start the game.
 
-In order to run Ex4_Server_v0.0.jar, simply enter the src directory, open cmd through src path and run the following command:
-java -jar Ex4_Server_v0.0.jar "LEVEL" (0-15 levels to choose)
+In order to run Ex4_Server_v0.0.jar, simply enter the project directory, open cmd through project's path and run the following command:
+java -jar Ex4_Server_v0.0.jar <LEVEL_NUM> (0-15 levels to choose)
 
-"""""""""".jar is the algorithm that playing the game file.It connect the server, pull the information and with the algorithms we used, catch the pokemons on the graph.
+Pokemon_Game_OOP.jar is the algorithm that playing the game file.It connect the server, pull the information and with the algorithms we used, catch the pokemons on the graph.
 
-In order to run """""""""".jar, enter the out directory and then to artifacts directory, open cmd through this path and run the following command:
-java -jar """""""""".jar
+In order to run Pokemon_Game_OOP.jar, enter out/artifacts/Pokemon_Game_OOP_jar directory. there you will find Pokemon_game_OOP_Zip_Jar.zip file. extract the file and than from the extracted directory run the following command: 
+java -jar Pokemon_Game_OOP.jar
 
-After runnig the both files, the following windoww should pop up with the relevant level, and you can see your offline game in " live".
+After runnig the both files, the following window should pop up with the relevant level, and you can see your offline game in " live".
 
 ![2022-01-08 (7)](https://user-images.githubusercontent.com/92723105/148659474-4579639c-6dbd-49a1-a539-1c650e8916ee.png)
 
