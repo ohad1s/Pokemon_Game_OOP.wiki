@@ -1,9 +1,7 @@
 **level 0:**
 
 Time: 30 secs.
-
 Moves: 262.
-
 Score: 85.
 
 **level 1:**
