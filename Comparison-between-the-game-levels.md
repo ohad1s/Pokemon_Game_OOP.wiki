@@ -1,15 +1,13 @@
 **level 0:**
 
-Time: 30 secs.
-Moves: 262.
+Time: 30 secs. 
+Moves: 262. 
 Score: 85.
 
 **level 1:**
 
-Time: 60 secs.
-
-Moves: 534.
-
+Time: 60 secs. 
+Moves: 534. 
 Score: 363.
 
 **level 2:**
