@@ -1,4 +1,4 @@
 **Project UML Diagram:**
 
-![PokemonGameDiagram](https://user-images.githubusercontent.com/78217803/148685568-7c0b20a3-e2c6-4673-8404-e0695c7fe7d7.jpeg)
+  ![PokemonGameDiagram (1)](https://user-images.githubusercontent.com/78217803/148685630-0043864f-e2c1-435e-b062-0940eec1741a.jpeg)
 
