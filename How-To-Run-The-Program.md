@@ -21,5 +21,6 @@ After the game is finished you can see your result on the screen, and then exit:
 
 A GIF showing how to run the program:
 
-![d7clisu-c2b6b1eb-![ezgif com-gif-maker](https://user-images.githubusercontent.com/78217803/148682946-76e13f2f-8d4b-4990-a389-f0503de369e7.gif)
+![ezgif com-gif-maker (2)](https://user-images.githubusercontent.com/78217803/148683602-c2cf8ed8-4696-45a1-8544-26202100a74d.gif)
+
  
